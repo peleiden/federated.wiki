@@ -2,7 +2,7 @@
 
 - Apply federated learning techniques using seperated, physical devices
 - Analyze runtime performance scaling using different methods and number of devices
-- Discuss limitations and applicability
+- Discuss limitations and applicability of the approaches explored
 
 ## Loose order of operations
 
