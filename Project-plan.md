@@ -22,5 +22,8 @@
 - Do experiments
   - Benchmark
   - Test different number of devices
-  - Test other stuff
-- Create poster
+  - Explore methods
+- Document project
+  - Poster
+  - Report
+
