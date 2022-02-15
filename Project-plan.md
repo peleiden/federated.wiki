@@ -1,4 +1,4 @@
-## Learning objectives
+## Learning objectives draft
 
 - Apply federated learning techniques using seperated, physical devices
 - Analyze runtime performance scaling using different methods and number of devices
