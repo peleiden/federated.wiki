@@ -6,3 +6,27 @@
 - Introducerer FL-metode baseret på iterative model-middelværdier, hvilket de tester empirisk.
 - Metode robust overfor variabilitet i data (ubalanceret og ikke-IID) 
 - Hovedproblem: Omkostning ved kommunikation
+- Idé: Lokale datasæt, lokale opdateringer, global model
+- Introducerer den simple FedAvg-algoritme
+- Understeger billedklassifikation og sprogmodeller som oplagte anvendelser
+- Optim.-problemet er kendetegnet ved:
+    - Lokale datasæt er ikke repræsentative for populationsfordeling (gør dem ikke-IID).
+    - Lokale datasæt ubalancerede.
+    - Mange klienter (massiv distribution)
+    - Begrænset kommunikation.
+- Arbejder i kommunikationsrunder, hvor en tilfældig delmængde af klienter er valgt og den globale tilstand sendes ud til dem. Disse klienter returnerer lokale opdateringer og serveren aggregerer disse.
+- For at få mere compute pr kommunikation, der er to idéer
+    - Flere klienter
+    - Mere lokal arbejde (flere lokale epoker) pr. runde'
+- De kører en baseline FedSGD. Her vælges en andel klienter og hver klient beregner gradient på lokal data, som returneres og midles til global opdatering.
+- De ændrer så baselinen ved at lave hver klient kører flere batches og så er det FedAvg.
+- Hyperparametre i FedAvg: 
+    - C: Andelen af klienter, der arbejder hver global iteration. De kører bl. a. 0.5 og 1
+    - E: Antallet af lokale epoker. De kører bl. a. 1, 5, 20
+    - B: Lokal batch-size. De kører bl. a. uendelig (hele lokal datasæt), 10 og 50
+- De kører nogle simple modeller på MNIST og et par andre cases.
+- De laver to partitioneringer på MNIST: IID og en bestemt opdeling, hvor de sorterer data og fordeler dataen grupperet til klienter.
+- De tester på højere værdier af C og finder, at højere C er vigtigere for ikke-IID. De ender med at vælge C=0.1
+- De tester højere B og E og viser, at flere lokale opdateringer (lavere B og højere E) giver rigtig god respons. De siger, at første prioritet skal være lav B. (så der er ingen grund til at køre med flere FP per batch).
+- For meget store værdier af E, der er divergens (giga overfit på lokale datasæt). De anbefaler decay på E i løbet af træning af store modeller.
+- De havde 100 klienter for MNIST
