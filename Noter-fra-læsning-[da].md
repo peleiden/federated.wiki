@@ -41,3 +41,13 @@
 - De tester på en række cases baseret på både noget CIFAR10 og noget NLP, men ingen MNIST.
 - Bruger Dirichilet-fordeling til at lave ubalanceret data. Virker som en god idé.
 - De laver kvalitativ analyse af metode og diskutere nogle typiske cases.
+
+## Bogen om FL
+- Har en fed oversigt over kendetegn ved FL, både cross-silo og cross-device i introduktionen
+- Har god opdeling af de typiske skridt i algoritmen (klientudvælgelse, udsendelse, klientberegning, aggregering af lokale resultater, modelopdatering).
+- Virker også, som om der en del fokus på praktiske problemer ved anvendelse til læsere som Sergey Brin og Tim Cook
+- Der er afsnit om at fjerne serveren og gøre det fuldt peer2peer. Der er en masse nørdede algoritmiske udfordringer her.
+- Nævner, at cross-silo kunne have opdeling ved features: Det er s'gu interessant, mine svende!
+### Metoder til forskellige problemer
+- Ikke-IID
+    - 
