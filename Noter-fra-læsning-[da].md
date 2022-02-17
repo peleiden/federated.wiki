@@ -30,3 +30,14 @@
 - De tester højere B og E og viser, at flere lokale opdateringer (lavere B og højere E) giver rigtig god respons. De siger, at første prioritet skal være lav B. (så der er ingen grund til at køre med flere FP per batch).
 - For meget store værdier af E, der er divergens (giga overfit på lokale datasæt). De anbefaler decay på E i løbet af træning af store modeller.
 - De havde 100 klienter for MNIST
+
+## Artiklen om det der Ensemble Distillation
+- Fokus: Situationer, hvor modeller ikke er helt ens på alle klienter og på serveren.
+- I stedet for at aggregere med middelværdi, aggregerer de med ensemble distillation
+- Har i introduktionen og related work en masse gode links til versioner af FedAvg
+- De kalder deres algoritme for FedDF
+- Idéen er at betragte alle de lokalt opdaterede modeller som et ensemble, som tilsammen er "lærer" for server-modellen, der er "elev".
+- Der køres en iterativ destilleringsprocedure ("modelfusion"), hvor "student" trænes af ensemblet vha. unlabeled data.
+- De tester på en række cases baseret på både noget CIFAR10 og noget NLP, men ingen MNIST.
+- Bruger Dirichilet-fordeling til at lave ubalanceret data. Virker som en god idé.
+- De laver kvalitativ analyse af metode og diskutere nogle typiske cases.
