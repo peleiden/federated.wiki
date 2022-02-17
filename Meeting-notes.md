@@ -17,3 +17,7 @@
 - Do your own implementation, but look at other people's stuff
 - Create a project plan
 - Read some literature
+
+# Meeting 2
+## Questions before
+- Which use-case could our Raspberry Pi idea simulate? We only have few (10-20) clients, but we simulate weak CPU devices, so it seems we are between two cases: cross-silo (few, powerful) and cross-device (many, weak).
