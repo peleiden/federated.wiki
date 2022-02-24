@@ -2,6 +2,13 @@
 
 - Apply federated learning techniques using seperated, physical devices
 - Analyze runtime performance scaling using different methods and number of devices
+  - Types of scalings:
+    - Number of devices
+    - Method for merging gradients
+    - Data distribution
+  - Measures:
+    - Accuracy
+    - Time
 - Discuss limitations and applicability of the approaches explored
 
 ## Loose order of operations
