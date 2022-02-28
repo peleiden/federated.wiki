@@ -2,7 +2,7 @@
 
 - Implement FedAvg on a federation of physical devices, analyzing the impact of device amount and number of local epochs on convergence time. 
 - Implement further aggregation schemes including destillation-based methods and compare their robustness against imbalanced and noisy device data.
-- Compare our experimental setup with real-world Federated Learning usecases, discussing practical challenges faced and technical limitations of simple Federated Learning implementations.
+- Compare our experimental setup with real-world Federated Learning (FL) usecases, discussing practical challenges faced and the FL's impact on user privacy and safety.
 
 ## Plan
 
