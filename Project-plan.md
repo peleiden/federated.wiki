@@ -16,15 +16,17 @@
   - Get easy pipeline for handling dataset
 - Develop distributed learning communication framework
   - Implement local FedAvg
-  - Send model and updates through http
+  - Send model and updates through HTTP
   - Receive updates
-  - Perform ocal updates
+  - Perform local updates
   - Distribute data
 - Setup physical devices
   - Get access to maximal number of Raspberry Pi's
   - Prepare SD card image
   - Setup port-forwarding
+  - Make over-the-air updating run
   - Have servers running
+  - Make devices robust to errors/reboots
 - Perform explorative experiments
   - Setup benchmark pipeline: When do we consider convergence?
   - Perform testing of number of devices, number of local epochs following the approach of original FL paper 
