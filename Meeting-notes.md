@@ -55,3 +55,7 @@
 - Maybe set aside some data or use synthetic images?
 - E.g. CIFAR-10 for small models and CIFAR-100 for distillation
 - Or use the unlabeled 80 million tiny images datasete for distillation
+- More experiments to understand hyperparameter impact
+- Plot loss and accuracy
+- Fix global standardization
+- Maybe apply augmentation to CIFAR-10
