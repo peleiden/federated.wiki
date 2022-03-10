@@ -59,3 +59,12 @@
 - Plot loss and accuracy
 - Fix global standardization
 - Maybe apply augmentation to CIFAR-10
+
+## Meeting 3
+- Run with higher local epochs and look for overfitting
+- Create extreme Dirichlet dividing labels completely
+- Next steps:
+- Loss plots
+- Make Dirichlet work
+- Make run on Raspberry Pi's
+- Possibly distillation
