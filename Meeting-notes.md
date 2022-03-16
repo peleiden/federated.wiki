@@ -60,7 +60,7 @@
 - Fix global standardization
 - Maybe apply augmentation to CIFAR-10
 
-## Meeting 3
+## Meeting 4
 - Run with higher local epochs and look for overfitting
 - Create extreme Dirichlet dividing labels completely
 - Next steps:
