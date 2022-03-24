@@ -109,3 +109,4 @@ Asger does not think it would help, as many of the devices are slow together, an
 - Batchnorm distillation
 - Look at reproduction of table 1: Use bigger model! 
 - Short literature review
+- Prepare ideas for experiments to run
