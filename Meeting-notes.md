@@ -70,3 +70,42 @@
 - Possibly distillation
 
 # Meeting 5
+## Pies
+- Asger shows images; Bo seems impressed.
+
+- Bo suggests it might be something that isn't deleted after each round.
+- Code had to be less elegant if the Python interpreter had to be restarted each time.
+- Is there a way to communicate round in bash:
+- Seems the best solution would be to do it in python because of overhead
+- We need the server that runs on each pie
+
+- It could be something with the network connection.
+
+- **Concerns about the non-linear data rate scaling**
+Asger suspects the reason is that they are all connected through wifi, and the personal switch we're using has some limitations.
+
+- Bo will ask if we can borrow ethernet cables and a switch for the 20 pies.
+
+- A lot of the weird bottlenecks are not too unrealistic compared to a real-life scenario?
+Bo agrees.
+
+- We can look at the convergence and not necessarily.
+
+- We might want a threshold on how long a pie can use to train before the model from them is no longer accepted.
+Asger does not think it would help, as many of the devices are slow together, and the threshold would mean we have to discard a lot of the results.
+
+- Bo thought that if we can show that the accuracy is not affected a lot if we cut off a couple of clients, the result will not change significantly.
+
+- Bo agrees that the interesting experiments would be with small alpha values, but we might also just want to make experiments with different alpha values to see the imbalance to accuracy performance.
+
+# Meeting 6
+- Data rate over wi-fi vs. Ethernet could be interesting as a way to look into global bottleneck
+- Nice main plot: accuracy vs communication time
+- Maybe remove time on server from time plots
+- Use HPC for experiments
+- We should get similar accuracy to centralized learning
+- Run data scale experiments with more data
+- Memory leak: We don't know why: Keep debugging
+- Batchnorm distillation
+- Look at reproduction of table 1: Use bigger model! 
+- Short literature review
