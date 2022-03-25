@@ -7,8 +7,8 @@
 ## Project description
 Federated Learning (FL) is emerging as a crucial mechanism for assuring user privacy in large-scale machine learning.
 In this project, we investigate FL compared to centralized learning on CIFAR-10 and MNIST.
-Focusing on practical challenges of FL, we develop code for managing a federation of 20 physical Raspberry Pi's reachable from anywhere as a simulation of real-world edge devices.
-On this setup, we implement the foundational FL algorithm, FedAvg, and test its' final performance and convergence time efficiency when varying the number of devices available and the amount of local work performed on each device.
+Focusing on practical challenges of FL, we develop code for managing a federation of 20 Raspberry Pi's reachable from anywhere as a simulation of real-world devices.
+On this setup, we implement the foundational FL algorithm, FedAvg, and test its final performance and convergence time efficiency when varying the number of devices available and the amount of local work performed on each device.
 Robustness is tested by introducing non-iid. device data distributions and adding image noise on a subset of clients.
 Finally, we investigate how these robustness tests are handled by the more flexible aggregation scheme, FedDF, employing ensemble distillation.
 
