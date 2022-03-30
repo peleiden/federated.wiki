@@ -114,3 +114,4 @@ Asger does not think it would help, as many of the devices are slow together, an
 # Meeting 7
 ## Agenda
 - Søren worked on memory leak (it is not a leak), so we are ready for experiments
+- New distillation results
