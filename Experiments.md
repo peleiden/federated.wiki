@@ -1,4 +1,4 @@
-# Main experiments
+# 1) Main experiments
 We choose baseline hyperparameters and vary one at a time.
 ## Possible baseline
 - Aggregation: FedAVG
@@ -19,8 +19,8 @@ We choose baseline hyperparameters and vary one at a time.
 - Varying noisy clients
 - FedDF: Varying local epochs, varying alpha, varying noisy clients
 
-# Comparison to centralized learning
+# 2) Comparison to centralized learning
 - Run baseline for "unlimited" communication rounds to show that after enough time, both FedAVG and FedDF can reach centralized
 
-# Different dataset
+# 3) Different dataset
 - Run baseline with a few of the variable variations
