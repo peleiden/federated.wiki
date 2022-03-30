@@ -77,7 +77,7 @@
 - Code had to be less elegant if the Python interpreter had to be restarted each time.
 - Is there a way to communicate round in bash:
 - Seems the best solution would be to do it in python because of overhead
-- We need the server that runs on each pie
+- We need the server that runs on each pie24
 
 - It could be something with the network connection.
 
@@ -110,3 +110,7 @@ Asger does not think it would help, as many of the devices are slow together, an
 - Look at reproduction of table 1: Use bigger model! 
 - Short literature review
 - Prepare ideas for experiments to run
+
+# Meeting 7
+## Agenda
+- Søren worked on memory leak (it is not a leak), so we are ready for experiments
