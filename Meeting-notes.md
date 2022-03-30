@@ -99,7 +99,7 @@ Asger does not think it would help, as many of the devices are slow together, an
 - Bo agrees that the interesting experiments would be with small alpha values, but we might also just want to make experiments with different alpha values to see the imbalance to accuracy performance.
 
 # Meeting 6
-- Data rate over wi-fi vs. Ethernet could be interesting as a way to look into global bottleneck
+- Data rate over Wi-Fi vs. Ethernet could be interesting as a way to look into global bottleneck
 - Nice main plot: accuracy vs communication time
 - Maybe remove time on server from time plots
 - Use HPC for experiments
@@ -114,4 +114,4 @@ Asger does not think it would help, as many of the devices are slow together, an
 # Meeting 7
 ## Agenda
 - Søren worked on memory leak (it is not a leak), so we are ready for experiments
-- New distillation results
+- Distillation: Heterogenous models
