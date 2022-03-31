@@ -15,7 +15,7 @@ We choose baseline hyperparameters and vary one at a time.
 ## Experiments
 - Varying number of clients sampled
 - Varying local epochs
-- Varying alpha
+- Varying alpha + IID
 - Varying noisy clients
 - FedDF: Varying local epochs, varying alpha, varying noisy clients
 
