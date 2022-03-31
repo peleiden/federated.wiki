@@ -21,6 +21,3 @@ We choose baseline hyperparameters and vary one at a time.
 
 # 2) Comparison to centralized learning
 - Run baseline for "unlimited" communication rounds to show that after enough time, both FedAVG and FedDF can reach centralized
-
-# 3) Different dataset
-- Run baseline with a few of the variable variations
