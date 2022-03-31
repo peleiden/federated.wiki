@@ -115,3 +115,32 @@ Asger does not think it would help, as many of the devices are slow together, an
 ## Agenda
 - Søren worked on memory leak (it is not a leak), so we are ready for experiments
 - Distillation: Heterogenous models
+- Noise
+- How to plot local test accuracies
+
+## Notes
+- No memory leak, but reduce batch size to 32
+- Ready for experiments using FedAvg
+- Distillation still does not work
+  - ResNet experiments
+  - With many local epochs FedDF is faster to converge, but they converge to the same
+  - Cannot run ResNet on Pies, as it is too big
+  - Much poorer performance than the paper
+  - Something is probably missing, or there is a bug in the implementation
+  - Asger and Gustav will look at the code for mistakes
+- Heterogenerous architectures would be cool
+  - How to train???
+  - Counterintuitive: Many small teacher networks to one big student
+  - Start with same architecture, then try different student architecture
+- Plot local test accuracy with both local epochs and comm rounds on x axis
+- Noise does not work
+  - Should be scrambled labels instead
+  - Scramble some % of labels on a set number of devices
+  - Use set % of scrambled labels and vary number of noisy devices
+  - Maybe use centralized learning to decide %, but probably not choose to high a percentage
+- Experiments
+  - See wiki
+  - Probably run each experiment three times
+  - Motivation for each experiment
+  - Only run number of clients and local epochs experiments on the Pies, as timings are needed
+  - Then the rest can be run on GPU's
