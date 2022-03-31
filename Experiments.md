@@ -2,10 +2,10 @@
 We choose baseline hyperparameters and vary one at a time.
 ## Possible baseline
 - Aggregation: FedAVG
-- Clients: 50
+- Clients: 40
 - Communication rounds: 20
 - Clients sampled: 20
-- Local data amount: 1000
+- Local data amount: 1250
 - Local epochs: 20
 - alpha: 1
 - Batch size: 32
