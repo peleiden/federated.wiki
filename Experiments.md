@@ -8,7 +8,7 @@ We choose baseline hyperparameters and vary one at a time.
 - Local data amount: 500
 - Local epochs: 20
 - alpha: 1
-- Batch size: 48
+- Batch size: 32
 - No noisy clients
 - CIFAR10
 
