@@ -144,3 +144,9 @@ Asger does not think it would help, as many of the devices are slow together, an
   - Motivation for each experiment
   - Only run number of clients and local epochs experiments on the Pies, as timings are needed
   - Then the rest can be run on GPU's
+
+# Meeting 8
+- Ensemble paper: Gradient clipping and cosine annealing
+- Mention limitations and specify them; do not conclude too much
+- For noisy clients, if you want to plot over time, maybe include number of bad clients each round
+- Cool accuracy plot: What about training accuracy on top of it?
