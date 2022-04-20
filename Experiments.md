@@ -14,10 +14,19 @@ We choose baseline hyperparameters and vary one at a time.
 
 ## Experiments
 - Varying number of clients sampled
+  - 5, 10, 20, 40
+  - 5x
 - Varying local epochs
+  - 1, 10, 20, 40, 80
+  - 1x på Pi med maks-tid til tidsplot
+  - 5x på HPC til comm round-plot
 - Varying alpha + IID
+  - IID, 10^-2, 1, 10^2
+  - 5x
 - Varying noisy clients
-- FedDF: Varying local epochs, varying alpha, varying noisy clients
+  - 0, 10, 20, 30, 40
+  - 5x
+- FedDF: Subject to change
 
 # 2) Comparison to centralized learning
 - Run baseline for "unlimited" communication rounds to show that after enough time, both FedAVG and FedDF can reach centralized
