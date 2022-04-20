@@ -150,3 +150,9 @@ Asger does not think it would help, as many of the devices are slow together, an
 - Mention limitations and specify them; do not conclude too much
 - For noisy clients, if you want to plot over time, maybe include number of bad clients each round
 - Cool accuracy plot: What about training accuracy on top of it?
+
+# Meeting 9
+- Ran multiple experiments over noisy clients. With 100% noise per noisy client, the curve makes sense, but with 50% noise, the curve never really falls. Let's use 100% noise as "noisy clients" and 50% is just an extra experiment.
+- For accuracy "hair" plot, we need to investigate bottom ones; choose one comm. round and plot sampled distributions and local test accuracy.
+- Oral exam: Presentation was a poster session on PC + explanation. We don't that anything this year.
+- 
