@@ -26,7 +26,7 @@ We choose baseline hyperparameters and vary one at a time.
 - Varying noisy clients
   - 0, 10, 20, 30, 40
   - 5x
-- FedDF: Subject to change
+- FedDF: Repeat alpha and noise experiments
 
 # 2) Comparison to centralized learning
 - Run baseline for "unlimited" communication rounds to show that after enough time, both FedAVG and FedDF can reach centralized
